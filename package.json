@@ -1,0 +1,23 @@
+{
+  "name": "videoscribe",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "videoscribe": "./index.ts"
+  },
+  "scripts": {
+    "dev": "bun --hot index.ts",
+    "build": "bun build --compile ./index.ts --outfile videoscribe",
+    "build:minify": "bun build --compile --minify ./index.ts --outfile videoscribe"
+  },
+  "dependencies": {
+    "nodejs-whisper": "latest"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
